@@ -1,31 +1,47 @@
-# 💫 About Me:
-🔭 I’m currently working on:<br><br>Learning Java programming and improving my coding skills<br>Building structured Git repositories for Java learning<br>Exploring Web Exploitation challenges in CTFs<br>👯 I’m looking to collaborate on:<br><br>Java-based projects<br>Open-source contributions<br>Competitive programming & problem-solving<br>🤝 I’m looking for help with:<br><br>Understanding advanced Java concepts like Multithreading & Streams<br>Best practices for Java project structure & Git workflows<br>Improving CTF Web Exploitation skills<br>🌱 I’m currently learning:<br><br>Java fundamentals, OOP, and Data Structures<br>Git version control & collaborative workflows<br>Cybersecurity & ethical hacking (CTF challenges)<br>💬 Ask me about:<br><br>Java programming & problem-solving<br>Setting up Git repositories & workflows<br>CTF Web Exploitation techniques<br>⚡ Fun fact:<br><br>I love breaking things just to fix them again! 🛠️ 😆<br>My debugging process includes coffee & console logs! ☕📜<br>
+# Atharv Mane
 
+**Cybersecurity Student · Authorized Bug Bounty Hunter · Security Research**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/thepasswordspoiler) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/thepasswordspoiler) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/thepasswordspoiler) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:athrmane4@gmail.com) 
+I’m a cybersecurity and IT student focused on web application security, vulnerability research, reconnaissance, and practical security engineering. I enjoy understanding how systems fail, building tools that support security testing, and documenting what I learn.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat&logo=spring&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=thepasswordspoiler&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=thepasswordspoiler&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=thepasswordspoiler&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=thepasswordspoiler&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=thepasswordspoiler&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[GitHub](https://github.com/thepasswordspoiler) · [LinkedIn](https://linkedin.com/in/thepasswordspoiler) · [Instagram](https://instagram.com/thepasswordspoiler)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=thepasswordspoiler&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/paypal.me/NAKEDWITCHI) 
+## Focus Areas
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- Web application security and authorized bug bounty testing
+- Reconnaissance and attack-surface mapping
+- Network security and security tooling
+- Linux, penetration-testing workflows, and OSCP preparation
+- Python, Java, C++, JavaScript, PHP, SQL, and Git
+
+## Selected Repositories
+
+| Project | Description |
+| --- | --- |
+| [Password-Generator](https://github.com/thepasswordspoiler/Password-Generator) | Browser-based password generator built with HTML, CSS, and JavaScript. |
+| [Email-Spoofing-Detector](https://github.com/thepasswordspoiler/Email-Spoofing-Detector) | Notebook-based email/spam classification experiment. |
+| [Network-Sniffer](https://github.com/thepasswordspoiler/Network-Sniffer) | Network traffic inspection project. |
+| [OSCP-Resources](https://github.com/thepasswordspoiler/OSCP-Resources) | Curated study and practice references for penetration testing. |
+| [OSCP-CheatSheet](https://github.com/thepasswordspoiler/OSCP-CheatSheet) | Quick-reference notes for common assessment workflows. |
+| [Java-Learning-Journey](https://github.com/thepasswordspoiler/Java-Learning-Journey) | Exercises and notes from learning Java. |
+
+*Some repositories contain learning material, experiments, or third-party projects. Check each repository’s README and license for attribution and usage details.*
+
+## Tools & Technologies
+
+**Security:** Burp Suite · Nmap · Wireshark · Kali Linux  
+**Languages:** Python · Java · C++ · JavaScript · PHP · SQL  
+**Workflow:** Git · GitHub · Linux · Docker
+
+## Working Principles
+
+- Test only systems for which I have explicit authorization.
+- Prefer reproducible findings, clear evidence, and responsible disclosure.
+- Credit original authors and respect project licenses.
+- Keep learning through hands-on labs, code review, and documentation.
+
+---
+
+Thanks for visiting. Feel free to explore the repositories and open an issue or discussion for constructive feedback.
