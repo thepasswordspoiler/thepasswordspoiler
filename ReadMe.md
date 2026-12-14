@@ -22,9 +22,7 @@ I’m a cybersecurity and IT student focused on web application security, vulner
 | --- | --- |
 | [Password-Generator](https://github.com/thepasswordspoiler/Password-Generator) | Browser-based password generator built with HTML, CSS, and JavaScript. |
 | [Email-Spoofing-Detector](https://github.com/thepasswordspoiler/Email-Spoofing-Detector) | Notebook-based email/spam classification experiment. |
-| [Network-Sniffer](https://github.com/thepasswordspoiler/Network-Sniffer) | Network traffic inspection project. |
-| [OSCP-Resources](https://github.com/thepasswordspoiler/OSCP-Resources) | Curated study and practice references for penetration testing. |
-| [OSCP-CheatSheet](https://github.com/thepasswordspoiler/OSCP-CheatSheet) | Quick-reference notes for common assessment workflows. |
+| [OSCP-Resources](https://github.com/thepasswordspoiler/OSCP-Resources) | OSCP study and practice reference collection. |
 | [Java-Learning-Journey](https://github.com/thepasswordspoiler/Java-Learning-Journey) | Exercises and notes from learning Java. |
 
 *Some repositories contain learning material, experiments, or third-party projects. Check each repository’s README and license for attribution and usage details.*
